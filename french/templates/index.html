@@ -873,7 +873,7 @@
             }
 
             function poll() {
-                fetch(`/status/${jobId}`)
+                fetch(`status/${jobId}`)
                     .then(function (response) {
                         if (!response.ok) throw new Error("Status request failed");
                         return response.json();
