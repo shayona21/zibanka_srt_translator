@@ -647,7 +647,7 @@
             }
 
             function poll() {
-                fetch(`/status/${jobId}`)
+                fetch(`status/${jobId}`)
                     .then((response) => response.json())
                     .then((job) => {
                         renderJob(job);
